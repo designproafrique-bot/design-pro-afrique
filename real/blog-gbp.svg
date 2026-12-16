@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340"><rect width="600" height="340" fill="#dbe8f7"/>
+<g stroke="#fff" stroke-width="14" fill="none"><path d="M-10 250 C120 230 200 120 330 140 S520 60 620 90"/><path d="M80 -10 L200 360"/><path d="M420 -10 C400 120 470 220 450 360"/></g>
+<g stroke="#f6d27a" stroke-width="8" fill="none"><path d="M-10 60 C150 90 260 40 620 200"/></g>
+<rect x="30" y="30" width="90" height="60" rx="8" fill="#c8e6c9"/><rect x="480" y="240" width="90" height="70" rx="8" fill="#c8e6c9"/>
+<g transform="translate(300 150)"><path d="M0 40 C-6 20 -36 4 -36 -22 A36 36 0 0 1 36 -22 C36 4 6 20 0 40Z" fill="#ea4335"/><circle cy="-22" r="13" fill="#fff"/></g>
+<g transform="translate(330 196)"><rect width="230" height="104" rx="14" fill="#fff"/>
+<text x="16" y="32" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="17" fill="#16104a">Votre entreprise</text>
+<text x="16" y="56" font-family="Inter,Arial,sans-serif" font-size="14" fill="#f5a623">★★★★★</text>
+<text x="104" y="56" font-family="Inter,Arial,sans-serif" font-size="13" fill="#5f6b7a">Avis clients</text>
+<rect x="16" y="70" width="86" height="22" rx="11" fill="#1a73e8"/><text x="59" y="85" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="12" fill="#fff">Itinéraire</text>
+<rect x="110" y="70" width="70" height="22" rx="11" fill="#e8f0fe"/><text x="145" y="85" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="12" fill="#1a73e8">Appeler</text></g>
+<g transform="translate(40 250)"><rect width="230" height="54" rx="27" fill="#fff"/><circle cx="30" cy="27" r="12" fill="none" stroke="#5f6b7a" stroke-width="3"/><path d="M39 36l8 8" stroke="#5f6b7a" stroke-width="3" stroke-linecap="round"/><text x="56" y="33" font-family="Inter,Arial,sans-serif" font-size="15" fill="#5f6b7a">imprimerie près de moi</text></g>
+</svg>

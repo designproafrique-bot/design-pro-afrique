@@ -1,0 +1,17 @@
+SITE DESIGN PRO AFRIQUE – MISE EN LIGNE SUR NETLIFY + BACK-OFFICE
+
+Contenu du dossier :
+- index.html ............ le site
+- real/ ................. les images (réalisations, logo, blog)
+- real/uploads/ ......... les images que vous ajouterez depuis le back-office
+- content/blog.json ..... les articles du blog (modifiés par le back-office)
+- admin/ ................ le back-office (adresse : votre-site.netlify.app/admin)
+
+Le back-office est déjà réglé pour le compte GitHub designproafrique-bot
+et le dépôt design-pro-afrique.
+
+SUIVI DES PROSPECTS (Netlify Forms)
+- Une seule fois : dans Netlify, ouvrez votre site > Forms > « Enable form detection », puis redéployez.
+- Ensuite, chaque demande du formulaire de contact (et chaque inscription aux conseils par e-mail)
+  est enregistrée dans Netlify > Forms : formulaire « prospects » et formulaire « newsletter ».
+- Le lien « Connexion » en bas du site ouvre la page de connexion Netlify.

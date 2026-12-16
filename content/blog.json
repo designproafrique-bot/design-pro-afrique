@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "titre": "Publier régulièrement : mieux vaut 3 posts par semaine que 10 d'un coup",
+      "categorie": "Réseaux sociaux",
+      "date": "2026-12-16",
+      "image": "/real/blog-1.jpg",
+      "resume": "Les réseaux montrent davantage les pages actives. La régularité compte plus que le volume.",
+      "contenu": "Quand une page publie beaucoup puis disparaît pendant des semaines, les algorithmes la montrent de moins en moins, même à ses propres abonnés. À l'inverse, un rythme stable installe la page dans le fil de son audience.\n\n\n1. Fixez un rythme tenable : 3 publications par semaine suffisent pour commencer.\n2. Une seule publication par jour : deux posts rapprochés se font concurrence.\n3. Préparez un calendrier sur un mois pour ne jamais être à court d'idées.\n4. Alternez conseils, coulisses, offres et actualités.\n5. Dans la première heure, répondez aux commentaires : c'est là que la publication décolle."
+    },
+    {
+      "titre": "Google Business Profile : 5 réglages pour être trouvé sur Maps",
+      "categorie": "Référencement",
+      "date": "2026-12-15",
+      "image": "/real/blog-2.jpg",
+      "resume": "Votre fiche Google est souvent la première chose qu'un client voit. Voici comment la rendre complète.",
+      "contenu": "1. Choisissez la bonne catégorie principale dans la liste proposée par Google.\n2. Ajoutez votre logo, une photo de couverture et des photos réelles de votre activité.\n3. Renseignez vos horaires, votre téléphone et votre site web.\n4. Décrivez vos services un par un, avec des mots que vos clients recherchent.\n5. Demandez un avis à vos clients satisfaits et répondez à chaque avis.\n\nUne fiche complète inspire confiance et remonte plus facilement dans les résultats locaux."
+    },
+    {
+      "titre": "Canva : 5 règles pour un visuel qui arrête le scroll",
+      "categorie": "Création de contenus",
+      "date": "2026-12-14",
+      "image": "/real/blog-3.jpg",
+      "resume": "Sur mobile, vous avez moins de deux secondes pour capter l'attention. Votre visuel doit aller droit au but.",
+      "contenu": "1. Un seul message par visuel, lisible en un coup d'œil.\n2. Un titre court, en gros, avec des mots simples.\n3. Une vraie photo plutôt qu'une illustration générique.\n4. Deux ou trois couleurs maximum, celles de votre marque.\n5. Votre logo et vos contacts toujours au même endroit, pour être reconnu."
+    }
+  ]
+}

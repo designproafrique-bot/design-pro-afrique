@@ -1,0 +1,32 @@
+# Back-office du site Design Pro Afrique
+backend:
+  name: github
+  repo: designproafrique-bot/design-pro-afrique
+  branch: main
+
+media_folder: real/uploads
+public_folder: /real/uploads
+
+collections:
+  - name: blog
+    label: Blog
+    files:
+      - name: articles
+        label: Articles du blog
+        file: content/blog.json
+        fields:
+          - name: articles
+            label: Articles
+            label_singular: Article
+            widget: list
+            summary: "{{fields.titre}}"
+            fields:
+              - { name: titre, label: Titre, widget: string }
+              - name: categorie
+                label: Catégorie
+                widget: select
+                options: ["Réseaux sociaux", "Référencement", "Création de contenus", "Design graphique", "Marketing digital", "Formation", "Intelligence artificielle"]
+              - { name: date, label: Date de publication, widget: datetime, date_format: "DD/MM/YYYY", time_format: false, format: "YYYY-MM-DD" }
+              - { name: image, label: "Image (format paysage 16:9)", widget: image }
+              - { name: resume, label: "Résumé (2 lignes)", widget: text }
+              - { name: contenu, label: Contenu de l'article, widget: markdown }
