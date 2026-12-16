@@ -15,3 +15,4 @@ SUIVI DES PROSPECTS (Netlify Forms)
 - Ensuite, chaque demande du formulaire de contact (et chaque inscription aux conseils par e-mail)
   est enregistrée dans Netlify > Forms : formulaire « prospects » et formulaire « newsletter ».
 - Le lien « Connexion » en bas du site ouvre la page de connexion Netlify.
+Mise en ligne du 16/12/2026
